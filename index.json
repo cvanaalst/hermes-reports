@@ -1,13 +1,13 @@
 [
  {
+  "name": "AliExpress deals (evening)",
+  "href": "deals/index.html",
+  "when": "21 Dec 18:04"
+ },
+ {
   "name": "Kickstarter finds (102)",
   "href": "kickstarter/index.html",
   "when": "21 Dec 12:16"
- },
- {
-  "name": "AliExpress deals (morning)",
-  "href": "deals/index.html",
-  "when": "21 Dec 08:00"
  },
  {
   "name": "TV price watch (2026-W49)",
