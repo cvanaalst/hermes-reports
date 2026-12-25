@@ -1,13 +1,13 @@
 [
  {
+  "name": "AliExpress deals (evening)",
+  "href": "deals/index.html",
+  "when": "25 Dec 18:00"
+ },
+ {
   "name": "Kickstarter finds (111)",
   "href": "kickstarter/index.html",
   "when": "25 Dec 08:04"
- },
- {
-  "name": "AliExpress deals (morning)",
-  "href": "deals/index.html",
-  "when": "25 Dec 08:02"
  },
  {
   "name": "LG G6 65\" + DSG10TY watch",
