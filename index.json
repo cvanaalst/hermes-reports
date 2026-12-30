@@ -1,5 +1,10 @@
 [
  {
+  "name": "AliExpress deals (evening)",
+  "href": "deals/index.html",
+  "when": "30 Dec 18:04"
+ },
+ {
   "name": "NVMe-behuizing M5 Pro (TB4/5, BE)",
   "href": "nvme-behuizing-tb/index.html",
   "when": "30 Dec 09:30"
@@ -8,11 +13,6 @@
   "name": "Kickstarter finds (39)",
   "href": "kickstarter/index.html",
   "when": "30 Dec 08:04"
- },
- {
-  "name": "AliExpress deals (morning)",
-  "href": "deals/index.html",
-  "when": "30 Dec 08:01"
  },
  {
   "name": "LG G6 65\" + DSG10TY watch",
