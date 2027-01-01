@@ -1,13 +1,13 @@
 [
  {
-  "name": "AliExpress deals (morning)",
-  "href": "deals/index.html",
+  "name": "Kickstarter finds (40)",
+  "href": "kickstarter/index.html",
   "when": "01 Jan 08:02"
  },
  {
-  "name": "Kickstarter finds (37)",
-  "href": "kickstarter/index.html",
-  "when": "31 Dec 08:04"
+  "name": "AliExpress deals (morning)",
+  "href": "deals/index.html",
+  "when": "01 Jan 08:02"
  },
  {
   "name": "NVMe-behuizing M5 Pro (TB4/5, BE)",
